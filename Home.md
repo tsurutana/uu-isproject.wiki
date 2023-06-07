@@ -13,6 +13,7 @@
    python -m venv venv
    ./venv/Script/activate
    ```
+   <img width="589" alt="PowerShell_No-00" src="https://github.com/tsurutana/uu-isproject/assets/12691885/a89ffa93-76cc-4e54-94f2-4312ef8f9388">
 1. プロンプトの先頭に(venv)が表示された状態で、必要なパッケージをインストールする
    ```
    pip install opencv-python matplotlib django
