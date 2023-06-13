@@ -8,7 +8,7 @@
 1. Microsoft StoreからPythonをインストールする
 1. 作業フォルダ`例: isproject`を作成しておく
 1. PowerShellを開いて作業フォルダに移動し、仮想環境を作る
-   ```
+   ```shell
    cd isproject
    python -m venv venv
    ./venv/Script/activate
@@ -27,23 +27,23 @@
 
 1. 作業フォルダの下にプロジェクトファイルを入れるフォルダ`例: django1`を作成する
 1. そのフォルダに移動し、プロジェクトファイルを作成する
-   ```
+   ```shell
    cd django1
    django-admin startproject config ./
    ```
 1. VS Codeを開く
-   ```
+   ```shell
    code .
    ```
 1. `setting.py`を書き換えて、言語とタイムゾーンを日本に設定する
-   ```
+   ```python
    # Internationalization
    # https://docs.djangoproject.com/en/4.2/topics/i18n/
    LANGUAGE_CODE = 'ja'
    TIME_ZONE = 'Asia/Tokyo'
    ```
 1. サーバーを実行してから、ブラウザでローカルホスト [localhost:8000](http://localhost:8000) にアクセス（ロケットの画像が出れば成功）
-   ```
+   ```shell
    python manage.py runserver
    ```
 
@@ -53,11 +53,11 @@
 
 1. Djangoを起動したPowerShellで、Ctrl+Cを押してサーバーを停止する
 1. アプリを作成する
-   ```
+   ```shell
    python manage.py startapp app01
    ```
 1. `setting.py`にアプリを追加
-   ```
+   ```python
    INSTALLED_APPS = [
         ~~~
         'django.contrib.staticfiles',
@@ -66,12 +66,12 @@
    ```
 1. URLとPython関数のマッピング
    * `app01/views.py`にリクエストがあったときに指定されたhtmlファイルを返す関数を追加する
-      ```
+      ```python
       def index(request):
           return render(request, 'app01/index.html')
       ```
    * `config/urls.py`を書き換えて、作成した関数とURLをマッピングする
-      ```
+      ```python
       urlpatterns = [
           path('admin/', admin.site.urls),
           path('', app01.views.index, name='app01')
