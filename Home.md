@@ -18,7 +18,8 @@
    ```
    pip install opencv-python matplotlib django
    ```
-1. OpenCVのサンプルプログラムを動かしてみよう
+1. [デジタル画像と空間フィルター](../デジタル画像と空間フィルター)のページを読んで、OpenCVのサンプルプログラムを動かしてみましょう
+   
 
 ## Djangoプロジェクトの作成
 
@@ -35,17 +36,18 @@
    ```shell
    code .
    ```
-1. `setting.py`を書き換えて、言語とタイムゾーンを日本に設定する
+1. `config/setting.py`を書き換えて、言語とタイムゾーンを日本に設定する
    ```python
    # Internationalization
    # https://docs.djangoproject.com/en/4.2/topics/i18n/
    LANGUAGE_CODE = 'ja'
    TIME_ZONE = 'Asia/Tokyo'
    ```
-1. サーバーを実行してから、ブラウザでローカルホスト [localhost:8000](http://localhost:8000) にアクセス（ロケットの画像が出れば成功）
+1. サーバーを実行してから、ブラウザでローカルホスト [localhost:8000](http://localhost:8000) にアクセス
    ```shell
    python manage.py runserver
    ```
+1. ロケットの画像が出れば成功です
 
 ## Djangoアプリの作成
 
@@ -54,31 +56,38 @@
 1. Djangoを起動したPowerShellで、Ctrl+Cを押してサーバーを停止する
 1. アプリを作成する
    ```shell
-   python manage.py startapp app01
+   python manage.py startapp app1
    ```
-1. `setting.py`にアプリを追加
+1. `config/setting.py`にアプリを追加
    ```python
    INSTALLED_APPS = [
         ~~~
         'django.contrib.staticfiles',
-        'app01',
+        'app1',
    ]
    ```
 1. URLとPython関数のマッピング
-   * `app01/views.py`にリクエストがあったときに指定されたhtmlファイルを返す関数を追加する
+   * `app1/views.py`にリクエストがあったときに指定されたhtmlファイルを返す関数を追加する
       ```python
       def index(request):
-          return render(request, 'app01/index.html')
+          return render(request, 'app1/index.html')
       ```
    * `config/urls.py`を書き換えて、作成した関数とURLをマッピングする
       ```python
+      import app1.views
       urlpatterns = [
           path('admin/', admin.site.urls),
-          path('', app01.views.index, name='app01')
+          path('', app1.views.index, name='app1')
       ]
       ```
-   * `app01/templates/app01`フォルダに`index.html`を作成する
+   * `app1/templates/app1`フォルダに`index.html`を作成する
+1. サーバーを実行してから、ブラウザでローカルホスト [localhost:8000](http://localhost:8000) にアクセス
+   ```shell
+   python manage.py runserver
+   ```
+1. index.htmlの内容が表示されれば成功です
 
+ここまでの手順で、アプリのひな型が完成しました。以降の手順で、画像処理の機能を追加していきます。
 
 ## リンク
 
