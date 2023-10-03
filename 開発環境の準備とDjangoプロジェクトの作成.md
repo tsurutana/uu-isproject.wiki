@@ -7,14 +7,14 @@
 1. 作業フォルダ`例: isproject`を作成しておく
 1. PowerShellを開いて作業フォルダに移動し、仮想環境を作る
    ```shell
-   cd isproject
-   python -m venv venv
-   ./venv/Script/activate
+   $ cd isproject
+   $ python -m venv venv
+   $ ./venv/Script/activate
    ```
    <img width="589" alt="PowerShell_No-00" src="https://github.com/tsurutana/uu-isproject/assets/12691885/a89ffa93-76cc-4e54-94f2-4312ef8f9388">
 1. プロンプトの先頭に(venv)が表示された状態で、必要なパッケージをインストールする
    ```
-   pip install opencv-python matplotlib django
+   (venv)$ pip install opencv-python matplotlib django
    ```
 1. [デジタル画像と空間フィルター](デジタル画像と空間フィルター)のページを読んで、OpenCVのサンプルプログラムを動かしてみましょう
 
@@ -28,12 +28,12 @@
 1. 作業フォルダの下にプロジェクトファイルを入れるフォルダ`例: django1`を作成する
 1. そのフォルダに移動し、プロジェクトファイルを作成する
    ```shell
-   cd django1
-   django-admin startproject config ./
+   $ cd django1
+   $ django-admin startproject config ./
    ```
 1. VS Codeを開く
    ```shell
-   code .
+   $ code .
    ```
 1. `config/setting.py`を書き換えて、言語とタイムゾーンを日本に設定する
    ```python
@@ -44,7 +44,7 @@
    ```
 1. サーバーを実行してから、ブラウザでローカルホスト [localhost:8000](http://localhost:8000) にアクセス
    ```shell
-   python manage.py runserver
+   $ python manage.py runserver
    ```
 1. ロケットの画像が出れば成功です
 
@@ -55,7 +55,7 @@
 1. Djangoを起動したPowerShellで、Ctrl+Cを押してサーバーを停止する
 1. アプリを作成する
    ```shell
-   python manage.py startapp app1
+   $ python manage.py startapp app1
    ```
 1. `config/setting.py`にアプリを追加
    ```python
@@ -82,7 +82,7 @@
    * `app1/templates/app1`フォルダに`index.html`を作成する
 1. サーバーを実行してから、ブラウザでローカルホスト [localhost:8000](http://localhost:8000) にアクセス
    ```shell
-   python manage.py runserver
+   $ python manage.py runserver
    ```
 1. index.htmlの内容が表示されれば成功です
 
