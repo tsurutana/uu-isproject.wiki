@@ -1,8 +1,6 @@
-# 画像処理サービスを作ろう
+以下は、個人のWindows PCで行う場合の説明です。演習室のPCを使用する場合は、C-learningにある資料を参照してください。
 
-以下は、Windows用の説明です。
-
-## 開発環境の準備
+# 開発環境の準備
 
 1. [Visual Studio Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code)のインストール
 1. Microsoft StoreからPythonをインストールする
@@ -19,9 +17,10 @@
    pip install opencv-python matplotlib django
    ```
 1. [デジタル画像と空間フィルター](デジタル画像と空間フィルター)のページを読んで、OpenCVのサンプルプログラムを動かしてみましょう
-   
 
-## Djangoプロジェクトの作成
+***   
+
+# Djangoプロジェクトの作成
 
 まずは、**プロジェクト**と呼ばれるデータベースやアプリの設定を集めたものを作成します。
 詳しくは[チュートリアル](https://docs.djangoproject.com/ja/4.2/intro/tutorial01/)の「プロジェクトを作成する」と「開発用サーバー」を読みましょう。
@@ -49,7 +48,7 @@
    ```
 1. ロケットの画像が出れば成功です
 
-## Djangoアプリの作成
+# Djangoアプリの作成
 
 1つのDjangoプロジェクトは複数のアプリを持つことができます。以下の手順でアプリを作成しましょう。
 
@@ -92,5 +91,4 @@
 ## リンク
 
 * [Django ドキュメント](https://docs.djangoproject.com/ja/4.2/)
-* [OpenCV: OpenCV-Python Tutorials](https://docs.opencv.org/3.4/d6/d00/tutorial_py_root.html) OpenCVのサンプル集
-* [GitHub - Colorful Image Colorization](https://github.com/richzhang/colorization) モノクロ画像のカラー化を試したい人向け
+
