@@ -16,9 +16,13 @@
 
 <dl>
   <dt>(1) OpenCVを利用した画像処理</dt>
-  <dd>各種画像処理関数や畳み込みフィルターを試す。パラメータの変更によって出力画像がどのように変化するか観察し、フィルターの挙動を理解する。</dd>
+  <dd>各種画像処理関数や畳み込みフィルターを試す。パラメータの変更によって出力画像がどのように変化するか観察し、フィルターの挙動を理解する。
+  <img src="https://github.com/tsurutana/uu-isproject/blob/95f950fed5b27fa71eacff2f2888c704c9d03bf1/assets/thresholding.jpg">
+  </dd>
   <dt>(2) Djangoを使用したWebアプリケーション開発</dt>
-  <dd>Djangoの基本となるMVC(MVT)モデルについて学習し、Webアプリケーションを開発する。</dd>
+  <dd>Djangoの基本となるMVC(MVT)モデルについて学習し、Webアプリケーションを開発する。
+  <img src="https://github.com/tsurutana/uu-isproject/blob/95f950fed5b27fa71eacff2f2888c704c9d03bf1/assets/rep.png" height="300">
+  </dd>
   <dt>(3) 最終課題</dt>
   <dd>画像処理機能を自由に組み込んで、独自のWebアプリケーションを開発する。OpenCVに限らず、他のモジュールや公開されているプログラムを利用して、様々な画像処理機能を組み込んでよい。</dd>
 </dl>
