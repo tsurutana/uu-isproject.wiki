@@ -25,9 +25,9 @@
 
 ### 資料
 
-本Repositoryとwiki [https://github.com/tsurutana/uu-isproject/wiki](https://github.com/tsurutana/uu-isproject/wiki)
+* 本Repositoryとwiki [https://github.com/tsurutana/uu-isproject/wiki](https://github.com/tsurutana/uu-isproject/wiki)
 
-Pythonの学習 [https://learn.microsoft.com/ja-jp/training/modules/python-install-vscode/](https://learn.microsoft.com/ja-jp/training/modules/python-install-vscode/)
+* Pythonの学習 [https://learn.microsoft.com/ja-jp/training/modules/python-install-vscode/](https://learn.microsoft.com/ja-jp/training/modules/python-install-vscode/)
 
 ### 補足情報
 
